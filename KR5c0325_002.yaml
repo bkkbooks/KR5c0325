@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR5c0325/krp/v1/juan/2
+seq: 2
+front:
+  text: 丹方鑑源卷中
+  hash: sha256:5c7dfdab01a96feeceab8513ef98d149ab9ce5dbe906a8100b204fce6b80da23
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5c0325_HFL_002-001a, image: hfl/0596/0596-150.png}
+body:
+  text: 諸石篇第六礠石四面熁鐡者上伏丹砂養汞去銀暈硬汞乳石可為外匱也鉛牙石出鉛坑中黃白色可制丹砂握雪礜石出曲灘驛盛寒有髓生於石上可採一分結十兩汞金星礜石乾汞用制丹砂制𥐼砂銀星礜乾汞用制𥐼砂制丹砂特生礜可用伏𥐼砂紅皮礜伏丹砂養汞桃花礜石乾汞紫礜石可制汞陽起石為外匱長理石可食賀母石如銀礦養丹砂滑石制雄雌為外匱寒水石為匱制丹砂制玄精秋石可作白玉硫𥕮浮水石去藥中惡物辟石黑色伏砒粉霜縮賀中用蜂窠石可作外匱凝水石可作油衣可食獨石外匱硝石玉金之使制砒制硫黃可作玉諸石中藥第七石膏桂州可結汞石脂固濟外匱石膽河中八𥟀化銀為金化鐵為銅出色去暈石麒麟碣出金色石炭伏硫黃去錫暈制雄雌制硇砂少可用石乳可作外匱石花可結砂子石甘穗文如錫結砂子出金色石緑結砂子石霜結砂子石殭蠶制丹砂石髓可結砂子紫石英赤白者可食為匱用諸霜第八粉霜化銅砒霜化銅乾汞大便霜制丹砂治風桑霜制丹砂硫黃諸鹽篇第九鹽精如水精出鹽池制汞制丹砂戎鹽赤黑二色出西戎壘卯制丹砂乾汞蠻鹽可伏雄雌作金用紅鹽為上也青鹽鄜州可乾汞制丹砂新羅黃鹽化汞成金可養丹砂煮汞鹵鹽煮四黃崖鹽出陵州亦曰生鹽如白礬養丹砂乾汞鹽緑結砂子鹽膽煮四黃銲物諸粉篇第十定粉可制雄養丹砂胡粉可制硫黃作匱蚌粉制硫黃膩粉伏者化銅雲母粉制汞伏丹砂可食諸硝篇第十一馬牙硝養丹砂制𥐼砂朴硝煮硫黃反雌雄縮水硝乾汞養丹砂芒硝伏雄坑硝可伏朱砂諸水篇第十二水精養丹砂茅屋雨水煮雲母蜜水煮丹砂諸土篇第十三土母赤色三學山伏𥐼砂土黃制雄黃伏龍肝十年竃下掘深一尺有一行如紫磁是也伏丹砂能縮賀苞金土結砂子代赭土出金色鉛坑赤土造丹砂銀地髓出均房制丹砂赤鳥腳可為外匱丹方鑑源卷中
+  hash: sha256:036a7ac6aa44424810ed20b62d9d26fcf82be572d1cde4601ac3f4e4d7f1ef7d
+metadata:
+  title: 丹方鑑源
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 00:56:08.033612'
+  source:
+    repository: kanripo
+    path: KR5c0325/KR5c0325_002.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:47da9e3d46425248df841ad19ac7c576d3246f4e107cc16497b805a689170e8a
